@@ -1,0 +1,8 @@
+The solver in main.ts is original work written for this entry: an exact nonogram line
+solver using the standard forward/backward dynamic-programming reachability method,
+dirty-line propagation, depth-first search with a most-constrained-cell branch rule,
+and probing. No code is copied from the kit's baseline (line-guess 1.0.0), from
+nonogram-solver, or from any other solver; only the puzzle and answer file formats
+follow the competition's specification.
+
+The entry as a whole is MIT-licensed (see LICENSE).
